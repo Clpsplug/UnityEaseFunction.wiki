@@ -66,7 +66,7 @@ Since `current` falls behind 0, the return clips to `start`, which is 0.
 ---
 
 ```
-EaseIn(0, 50, -50, 100, false, true)
+EaseIn(0, 50, 3, -50, 100, false, true)
 ```
 
 This returns `-6.25`.  
