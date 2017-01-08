@@ -14,8 +14,8 @@ Returns linear shaping easing value.
 |double|end|Value when `current == max`|
 |double|current|Current Progress (against Max)|
 |double|max|Maximum Progress|
-|double|overshoot|True to allow the return to exceed `end`, when current > max|
-|double|undershoot|True to allow the return to fall behind `start`, when current < 0|
+|bool|overshoot|True to allow the return to exceed `end`, when current > max|
+|bool|undershoot|True to allow the return to fall behind `start`, when current < 0|
 
 ## Examples
 
