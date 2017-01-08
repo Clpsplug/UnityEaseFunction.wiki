@@ -1,5 +1,19 @@
 # Unity Ease Function Reference
 
+Since Unity seems to lack in ease function, here's what I created.
+
+## Feature
+
+* Good for faking physical movement
+* Can be used to create counter
+* Configurable Monomial Shaping Ease Function
+* Overshoot / Undershoot controlling
+* More to come!
+
+# EaseFunction Class Reference
+
+Provides Ease Functions.
+
 ## Static Public Member Functions
 
 |Type|Function|
