@@ -6,7 +6,7 @@ public static float EaseIn(double start, double end, double power, double curren
 
 Returns Monomial shaping easing value.  
 It uses `f(x) = x^(power)` to shape the function,  
-which means the way it works is the same as [`Linear`](Linear), except the progression is raised to the power of paramater `power`.
+which means the way it works is the same as [`Linear`](Linear), except the progression is raised to the power of parameter `power`.
 
 
 ## Parameters
@@ -23,8 +23,8 @@ which means the way it works is the same as [`Linear`](Linear), except the progr
 
 ## Remarks
 
-The shaping function **will still be in effect** even if `overshoot` is `true`.
-Be careful when setting `current` exceeding `max` in that case, or you might end up creating very flashy action, or even a mathematical overflow!
+* The shaping function **will still be in effect** even if `overshoot` is `true`. Be careful when setting `current` exceeding `max` in that case, or you might end up creating very flashy action, or even a mathematical overflow!
+* Setting the `power` to 1 is the same as using [`Linear`](Linear).
 
 ## Examples
 
